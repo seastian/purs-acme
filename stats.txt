@@ -1,27 +1,27 @@
 'purs' 'compile' '--source-globs-file' 'sources.txt' +RTS '-N' '-sstats.txt' 
- 448,761,996,296 bytes allocated in the heap
-  86,000,620,168 bytes copied during GC
-   1,389,766,704 bytes maximum residency (39 sample(s))
-      15,732,600 bytes maximum slop
-            3891 MiB total memory in use (0 MiB lost due to fragmentation)
+ 244,192,893,800 bytes allocated in the heap
+  75,082,410,768 bytes copied during GC
+   1,409,996,352 bytes maximum residency (34 sample(s))
+      16,230,848 bytes maximum slop
+            3888 MiB total memory in use (0 MiB lost due to fragmentation)
 
                                      Tot time (elapsed)  Avg pause  Max pause
-  Gen  0     20264 colls, 20264 par   88.627s  26.122s     0.0013s    0.0084s
-  Gen  1        39 colls,    38 par   29.499s   3.859s     0.0990s    0.1906s
+  Gen  0     13248 colls, 13248 par   56.774s  19.087s     0.0014s    0.0089s
+  Gen  1        34 colls,    33 par   23.722s   3.168s     0.0932s    0.1958s
 
-  Parallel GC work balance: 66.99% (serial 0%, perfect 100%)
+  Parallel GC work balance: 63.18% (serial 0%, perfect 100%)
 
   TASKS: 42 (1 bound, 41 peak workers (41 total), using -N10)
 
   SPARKS: 4556 (4556 converted, 0 overflowed, 0 dud, 0 GC'd, 0 fizzled)
 
-  INIT    time    0.004s  (  0.004s elapsed)
-  MUT     time  171.470s  ( 22.159s elapsed)
-  GC      time  118.125s  ( 29.982s elapsed)
-  EXIT    time    0.065s  (  0.010s elapsed)
-  Total   time  289.665s  ( 52.155s elapsed)
+  INIT    time    0.005s  (  0.004s elapsed)
+  MUT     time  104.922s  ( 14.618s elapsed)
+  GC      time   80.497s  ( 22.255s elapsed)
+  EXIT    time    0.070s  (  0.010s elapsed)
+  Total   time  185.493s  ( 36.887s elapsed)
 
-  Alloc rate    2,617,143,209 bytes per MUT second
+  Alloc rate    2,327,371,167 bytes per MUT second
 
-  Productivity  59.2% of total user, 42.5% of total elapsed
+  Productivity  56.6% of total user, 39.6% of total elapsed
 
